@@ -20,7 +20,14 @@
 }
 
 body {
-  background: var(--background);
+  background-color: #030712;
+  background-image:
+    linear-gradient(rgba(3, 7, 18, 0.68), rgba(3, 7, 18, 0.68)),
+    url("https://blog.directdevelopment.com/hubfs/best%20college%20websites.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
