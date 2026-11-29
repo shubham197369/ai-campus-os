@@ -5,7 +5,7 @@ const dbConfig = {
   port: Number(process.env.DB_PORT || process.env.DATABASE_PORT) || 51544,
   user: process.env.DB_USER || process.env.DATABASE_USER || 'root',
   password: process.env.DB_PASSWORD || process.env.DATABASE_PASSWORD || '',
-  database: process.env.DB_NAME || process.env.DATABASE_NAME || 'ai_campus_os',
+  database: process.env.DB_NAME || process.env.DATABASE_NAME || 'railway',
 };
 
 interface AuditEntry {
