@@ -3,7 +3,7 @@ import mysql from 'mysql2/promise';
 import { verifySessionFromRequest, isAdminRole } from '@/lib/auth-session';
 
 const dbConfig = {
-  host: '127.0.0.1',
+  host: process.env.DATABASE_HOST || 'centerbeam.proxy.rlwy.net',
   port: 3306,
   user: 'root',
   password: '',

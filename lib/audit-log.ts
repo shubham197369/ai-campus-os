@@ -1,7 +1,7 @@
 import mysql from 'mysql2/promise';
 
 const dbConfig = {
-  host: process.env.DB_HOST || process.env.DATABASE_HOST || '127.0.0.1',
+  host: process.env.DB_HOST || process.env.DATABASE_HOST || 'centerbeam.proxy.rlwy.net',
   port: Number(process.env.DB_PORT || process.env.DATABASE_PORT) || 3306,
   user: process.env.DB_USER || process.env.DATABASE_USER || 'root',
   password: process.env.DB_PASSWORD ?? process.env.DATABASE_PASSWORD ?? '',
