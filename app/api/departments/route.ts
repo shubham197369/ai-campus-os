@@ -4,7 +4,7 @@ import { verifySessionFromRequest, isAdminRole } from '@/lib/auth-session';
 
 const dbConfig = {
   host: process.env.DATABASE_HOST || 'centerbeam.proxy.rlwy.net',
-  port: 3306,
+  port: 51544,
   user: 'root',
   password: '',
   database: 'ai_campus_os',
