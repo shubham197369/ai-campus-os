@@ -8,7 +8,7 @@ const dbConfig = {
   port: 51544,
   user: 'root',
   password: process.env.DATABASE_PASSWORD || process.env.DB_PASSWORD || '',
-  database: 'ai_campus_os',
+  database: 'railway',
 };
 
 // POST: Add new department/branch achievement
