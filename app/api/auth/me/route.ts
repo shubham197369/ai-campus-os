@@ -1,11 +1,10 @@
-import { NextResponse } from 'next/server';
+import { connection, NextResponse } from 'next/server';
 import { verifySessionFromRequest } from '@/lib/auth-session';
 
 export async function GET(req: Request) {
-  try {
-    // Touching request headers keeps this handler dynamic under cacheComponents
-    void req.headers.get('cookie');
+  await connection();
 
+  try {
     const session = verifySessionFromRequest(req);
     if (!session) {
       return NextResponse.json(
