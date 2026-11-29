@@ -17,7 +17,7 @@ const poolConfig = {
   host,
   port,
   user,
-  password: password ?? '',
+  password: process.env.DATABASE_PASSWORD || process.env.DB_PASSWORD || '',
   database,
   waitForConnections: true,
   connectionLimit: 30,

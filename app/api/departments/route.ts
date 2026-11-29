@@ -6,9 +6,9 @@ const dbConfig = {
   host: process.env.DATABASE_HOST || 'centerbeam.proxy.rlwy.net',
   port: 51544,
   user: 'root',
-  password: '',
+  password:process.env.DATABASE_PASSWORD || process.env.DB_PASSWORD || '',
   database: 'ai_campus_os',
-};
+};  
 
 export async function GET() {
   let connection;
