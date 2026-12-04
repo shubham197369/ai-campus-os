@@ -1,8 +1,10 @@
-import { NextResponse } from 'next/server';
+import { connection, NextResponse } from 'next/server';
 import { db } from '@/lib/db';
 import { isAdminRole, verifySessionFromRequest } from '@/lib/auth-session';
 
 export async function GET(req: Request) {
+  await connection();
+
   try {
     const session = verifySessionFromRequest(req);
 
